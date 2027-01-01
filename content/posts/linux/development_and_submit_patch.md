@@ -16,13 +16,13 @@ draft: false
     - `./scripts/checkpatch.pl --patch`
     - 使用 [sparse](https://www.kernel.org/doc/html/latest/dev-tools/sparse.html) -> `make C=1`
 - LKML 上提交 patch
-  - [Generate patch](http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/)
+  - [Generate patch](https://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/)
     - Generate patch `git format-patch HEAD~`
       - With versioning `git format-patch -v3 HEAD^`
     - Apply patch `git am [patch filename]`
   - [Setup email](https://git-send-email.io/) using gmail on Ubuntu
     - `sudo apt install git git-email`
-    - Get an [app password](https://security.google.com/settings/security/apppasswords)
+    - Get an [app password](https://myaccount.google.com/apppasswords)
     - Edit `~/.gitconfig`
       ```text
       [sendemail]
@@ -38,7 +38,7 @@ draft: false
     - Try to send a patch using [the git-send-email.io instructions](https://git-send-email.io/#step-3)
   - Get the maintainer's email to send to
     - e.g. `./scripts/get_maintainer.pl -f include/linux/compiler.h`
-  - [Reply review emails](https://wiki.openstack.org/wiki/MailingListEtiquette#Replies)
+  - [Reply review emails](https://subspace.kernel.org/etiquette.html)
     - 針對 gmail 的 email, 改成 plain text mode, 就可以正常使用 reply all 解決
 - References
   - [henrybear327 hackmd notes](https://hackmd.io/KYskENooQzCUrHD3MWXIcw?view)

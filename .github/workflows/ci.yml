@@ -70,7 +70,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Check spelling
-        uses: crate-ci/typos@v1.51.1
+        uses: crate-ci/typos@v1.53.0
 
   links:
     runs-on: ubuntu-latest

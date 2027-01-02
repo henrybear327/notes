@@ -79,7 +79,7 @@ params:
   profileMode:
     enabled: true # needs to be explicitly set
     title: "Welcome to Henry's blog! \U0001F44B"
-    subtitle: "The new year resolution of 2024 - writing down my learning journey, weekly!"
+    subtitle: "努力成為更好的自己 :)"
     imageUrl: "profile_zinal.jpg"
     imageWidth: 240
     imageHeight: 240

@@ -1,5 +1,5 @@
 ---
-title: 'Diary - {{ .Date | time.Format ":date_long" }}'
+title: '{{ .Date | time.Format ":date_long" }}'
 date: {{ .Date }}
 tags: ["diary"]
 categories: ["diary"]
